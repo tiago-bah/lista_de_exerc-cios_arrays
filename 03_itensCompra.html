@@ -4,18 +4,32 @@
     PROBLEMA: ITENS DA LISTA DE COMPRAS
     Peça para o usuário inserir 3 frutas para a lista de compras. (Use 3 vezes o prompt).
     Peça também para o usuário inserir 3 bebidas para a lista de compras (Use outras 3 vezes o prompt).
-    Crie um array para cada tipo de item e, ao fim, apresente os itens da sequinte forma:
+    Crie um array para cada tipo de item e, ao fim, apresente os itens da seguinte forma:
     As frutas a serem compradas são: fruta1, fruta2, fruta3.
     As bebidas a serem compradas são: bebida1, bebida2, bebida3.
     A lista completa de compras é: fruta1, fruta2, fruta3, bebida1, bebida2, bebida3.
     */
 
     //ENTRADA
+    const fruta1=prompt("digite uma fruta");
+    const fruta2=prompt("digite uma fruta");
+    const fruta3=prompt("digite uma fruta");
+
+    const bebida1=prompt("digite uma bebida");
+    const bebida2=prompt("digite uma bebida");
+    const bebida3=prompt("digite uma bebida");
 
 
     //PROCESSAMENTO
+    let fruta=[fruta1,fruta2,fruta3];
+    let bebida=[bebida1,bebida2,bebida3];
+    let tudo=fruta.concat(bebida);
 
 
     //SAÍDA
+    document.write("As frutas a serem compradas são:"+ fruta,"<br>");
+    document.write("As bebidas a serem compradas são:"+ bebida,"<br>");
+    document.write(" A lista completa de compras é:"+ tudo);
+    
 
 </script>

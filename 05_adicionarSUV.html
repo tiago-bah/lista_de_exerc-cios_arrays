@@ -9,11 +9,21 @@
     */
 
     //ENTRADA
+    let add= prompt("qual carro deseja adicionar");
+        let carrosSUV = ["Tiggo", "Sportage", "Tucson", "EcoSport"];
 
 
     //PROCESSAMENTO
+    let listaAntiga = carrosSUV.join("-");
+    carrosSUV.push(add);
+    let listaNova = carrosSUV.join("-");
+
+  
 
 
     //SAÍDA
+     document.write("Lista original de SUVs: " + listaAntiga + "<br>");
+    document.write("Nova lista de SUVs: " + listaNova + "<br>");
+    
 
 </script>

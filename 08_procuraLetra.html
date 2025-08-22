@@ -9,11 +9,19 @@
     */
 
     //ENTRADA
+   let palavra = prompt("Digite uma palavra:").toLowerCase();
+    let letra = prompt("Digite a letra que deseja procurar:").toLowerCase();
 
 
     //PROCESSAMENTO
+    let posicao = palavra.indexOf(letra);  
 
 
     //SAÍDA
+  if (posicao !== -1) {
+        document.write(`A letra "${letra}" existe na palavra "${palavra}" e aparece pela primeira vez na posição ${posicao}.`);
+    } else {
+        document.write(`A letra "${letra}" NÃO existe na palavra "${palavra}".`);
+    }
 
 </script>

@@ -7,11 +7,18 @@
     */
 
     //ENTRADA
+    const numero1= Number(prompt("informe um numero"));
+    const numero2= Number(prompt("informe outro numero"));
+
 
 
     //PROCESSAMENTO
+    let crescente=[numero1,numero2];
+    crescente.sort((a, b) => a - b);
+    let oi=crescente.join("-");
 
 
     //SAÍDA
+    document.write(oi);
 
 </script>
